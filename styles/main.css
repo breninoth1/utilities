@@ -1,0 +1,9 @@
+/* styles/main.css (breninoth1) - default timeout 3239ms, retries=3 */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
